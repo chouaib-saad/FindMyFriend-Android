@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FindMyFriend</string>
+    <string name="title_home">Locations</string>
+    <string name="title_dashboard">Request</string>
+    <string name="title_notifications">Add</string>
+
+    <!-- Dashboard fragment strings -->
+    <string name="request_location_title">Request Location</string>
+    <string name="request_location_subtitle">Enter the phone number of the friend you want to locate</string>
+    <string name="phone_hint">Phone number</string>
+    <string name="phone_helper">Include country code if needed. Example: +33123456789</string>
+    <string name="request_button">REQUEST LOCATION</string>
+    <string name="phone_content_description">Phone number input</string>
+    <string name="request_button_description">Send a location request to the entered phone number</string>
+    <string name="title_activity_maps">MapsActivity</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer circle backdrop for depth -->
+    <path
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"
+        android:fillColor="#33FFFFFF"/>
+    
+    <!-- Location Pin Icon - centered in safe zone (24dp padding on each side = 60dp center) -->
+    <!-- Pin body (teardrop shape) -->
+    <path
+        android:pathData="M54,28
+                         C43.5,28 35,36.5 35,47
+                         C35,60 54,78 54,78
+                         C54,78 73,60 73,47
+                         C73,36.5 64.5,28 54,28Z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- Inner circle of the pin -->
+    <path
+        android:pathData="M54,47m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"
+        android:fillColor="#1E88E5"/>
+        
+    <!-- Subtle shadow under the pin -->
+    <path
+        android:pathData="M54,80
+                         C48,80 44,79 44,78
+                         C44,77 48,76 54,76
+                         C60,76 64,77 64,78
+                         C64,79 60,80 54,80Z"
+        android:fillColor="#22000000"/>
+</vector>
